@@ -1,11 +1,23 @@
 # Mobile Sales Dashboard | Power BI Project
 
-An interactive Power BI dashboard that tracks mobile phone sales. It brings together sales value, units sold, transactions, average price, customer ratings, payment methods, and city-level sales into one view, with year, quarter and month comparisons and a month-to-date (MTD) trend.
+This Power BI dashboard tracks 3,835 mobile sales transactions from 2021 through 2024. It brings together sales value, units sold, transactions, average price, customer ratings, payment methods, and city-level sales into one view, with year, quarter and month comparisons and a month-to-date (MTD) trend.
 
 **Developer:** Rahul Dandotiya  
 **Tools:** Microsoft Power BI, DAX, Power Query, Microsoft Excel
 
----
+## Project files
+
+<pre>
+📂 <strong>Mobile-Sales-Dashboard-PowerBI</strong>
+├── 📊 Mobile Sales Dashboard.pbix  <em>(unavailable)</em>
+├── 📗 Mobile Sales Data.xlsx       <em>(kept private)</em>
+├── 📕 <a href="./Mobile%20Sales%20Project%20Report.pdf">Mobile Sales Project Report.pdf</a>
+├── 📄 <a href="./README.md">README.md</a>
+└── 📂 <a href="./Screenshots/">Screenshots</a>
+    ├── 🖼️ <a href="./Screenshots/Sales_Overview.png">Sales_Overview.png</a>
+    ├── 🖼️ <a href="./Screenshots/Year_Comparison.png">Year_Comparison.png</a>
+    └── 🖼️ <a href="./Screenshots/MTD_Analysis.png">MTD_Analysis.png</a>
+</pre>
 
 ## Dashboard Preview
 
@@ -53,10 +65,3 @@ Each month combines transactions across all available years. Sales equal units s
 - **Customer ratings lean positive.** Good is the dominant rating status.
 - **Sales peak early in the week.** In the May view, Tuesday is the strongest day and Thursday the weakest.
 - **August is recovering.** Sales fell from about 23.1M in 2022 to about 18.9M in 2023, then rose to about 19.6M in 2024.
-
-## Project files
-
-- [Project report (PDF)](Mobile%20Sales%20Project%20Report.pdf) documents the dashboard and findings.
-- [Dashboard screenshots](Screenshots/) show the three report views.
-
-The dashboard covers 3,835 transactions from 2021 through 2024. This repository includes static previews and the project report. The source workbook and interactive Power BI file are excluded.
