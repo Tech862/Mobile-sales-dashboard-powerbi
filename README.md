@@ -9,13 +9,13 @@ This Power BI dashboard tracks 3,835 mobile sales transactions from 2021 through
 
 <pre>
 📂 <strong>Mobile-Sales-Dashboard-PowerBI</strong>
-├── 📂 <a href="./Screenshots/">Screenshots</a>
-│   ├── 🖼️ <a href="./Screenshots/MTD_Analysis.png">MTD_Analysis.png</a>
-│   ├── 🖼️ <a href="./Screenshots/Year_Comparison.png">Year_Comparison.png</a>
-│   └── 🖼️ <a href="./Screenshots/Sales_Overview.png">Sales_Overview.png</a>
-├── 📄 <a href="./README.md">README.md</a>
+├── 📗 <a href="./Mobile%20Sales%20Data.xlsx">Mobile Sales Data.xlsx</a>
 ├── 📕 <a href="./Mobile%20Sales%20Project%20Report.pdf">Mobile Sales Project Report.pdf</a>
-└── 📗 <a href="./Mobile%20Sales%20Data.xlsx">Mobile Sales Data.xlsx</a>
+├── 📄 <a href="./README.md">README.md</a>
+└── 📂 <a href="./Screenshots/">Screenshots</a>
+    ├── 🖼️ <a href="./Screenshots/Sales_Overview.png">Sales_Overview.png</a>
+    ├── 🖼️ <a href="./Screenshots/Year_Comparison.png">Year_Comparison.png</a>
+    └── 🖼️ <a href="./Screenshots/MTD_Analysis.png">MTD_Analysis.png</a>
 </pre>
 
 ## Dashboard Preview
